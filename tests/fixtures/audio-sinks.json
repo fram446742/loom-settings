@@ -1,0 +1,20 @@
+{
+  "backend": "native",
+  "default": "alsa_output.speakers",
+  "sinks": [
+    {
+      "id": 41,
+      "name": "alsa_output.speakers",
+      "description": "Built-in Speakers",
+      "volume": 1.0,
+      "mute": false
+    },
+    {
+      "id": 42,
+      "name": "alsa_output.headphones",
+      "description": "Headphones",
+      "volume": 0.5,
+      "mute": true
+    }
+  ]
+}
